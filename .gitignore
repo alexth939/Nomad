@@ -1,21 +1,21 @@
 # Ignore everything
-/Service-Infrastructure/*
+/Nomad/*
 
 # Unignore .gitignore itself
 !.gitignore
 
 # Re-include Assets path, but not its contents
-!/Service-Infrastructure/Assets/
-/Service-Infrastructure/Assets/*
+!/Nomad/Assets/
+/Nomad/Assets/*
 
 # Re-include Plugins and your plugin folder
-!/Service-Infrastructure/Assets/Plugins/
-!/Service-Infrastructure/Assets/Plugins/Service-Infrastructure/
-!/Service-Infrastructure/Assets/Plugins/Service-Infrastructure/**
+!/Nomad/Assets/Plugins/
+!/Nomad/Assets/Plugins/Nomad/
+!/Nomad/Assets/Plugins/Nomad/**
 
-# Ignore ONLY *.meta files directly inside /Service-Infrastructure/Assets/Plugins/
+# Ignore ONLY *.meta files directly inside /Nomad/Assets/Plugins/
 # (not recursive — doesn't affect your plugin folder)
-/Service-Infrastructure/Assets/Plugins/*.meta
+/Nomad/Assets/Plugins/*.meta
 
 # Ignore release artifacts
 /Releases/
